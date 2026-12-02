@@ -1,0 +1,19 @@
+option,lane,passed,per_hour,mean_s,stopped_s,mean_kmh
+The mall today,"Trams eastbound (86, 96)",2,12,212.2,79.3,4.9
+The mall today,"Trams westbound (86, 96)",2,12,219.2,106.5,4.7
+The mall today,"Trams north, Elizabeth Street",3,18,55,20.6,11.4
+The mall today,"Trams south, Elizabeth Street",4,24,64.3,28.6,9.7
+The mall today,"Trams north, Swanston Street",7,42,66.9,28.2,9.4
+The mall today,"Trams south, Swanston Street",7,42,58.4,25.2,10.7
+The mall today,"Cars north, Elizabeth Street",61,366,35.7,7.5,15.6
+The mall today,"Cars south, Elizabeth Street",51,306,32.9,7.6,16.9
+Cars back (illustration),"Trams eastbound (86, 96)",2,12,160.5,71.6,6.4
+Cars back (illustration),"Trams westbound (86, 96)",2,12,147.3,65.4,7
+Cars back (illustration),"Trams north, Elizabeth Street",3,18,55,20,11.4
+Cars back (illustration),"Trams south, Elizabeth Street",4,24,64.7,29.5,9.7
+Cars back (illustration),"Trams north, Swanston Street",6,36,87.1,38,7.2
+Cars back (illustration),"Trams south, Swanston Street",6,36,66.3,26.2,9.4
+Cars back (illustration),"Cars north, Elizabeth Street",54,324,31.9,8.9,17.4
+Cars back (illustration),"Cars south, Elizabeth Street",49,294,71.2,26.6,7.8
+Cars back (illustration),"Cars eastbound, Bourke Street",22,132,171.6,99.3,5.6
+Cars back (illustration),"Cars westbound, Bourke Street",32,192,64.5,23.9,14.9

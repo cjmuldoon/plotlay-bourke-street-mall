@@ -1,0 +1,38 @@
+People in Bourke Street Mall at 1 pm, and what cars would do to it
+A street scene of Bourke Street Mall, Melbourne, between Elizabeth and Swanston Streets, 13:00 to 13:10, in two design
+options: the mall today, and an illustration with a roadway and cars back.
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+This is an illustration of a scenario from the flows entered, not a forecast or a calibrated pedestrian model.
+
+This repository contains code, data we made, and data from the sources below.
+
+CODE
+  The notebook is licensed under the MIT licence (LICENSE).
+
+DATA (data/)
+  The street parts and everything worked out on them are derived from OpenStreetMap, which is under the Open Database
+  Licence, so they stay under the ODbL: data/ is licensed under the Open Database Licence 1.0 (LICENSE-DATA), and if
+  you publicly use a database made from it, offer that database under the ODbL too. The exceptions are
+  data/sensor_counts_1pm.csv and data/sensor_averages_1pm.csv (City of Melbourne, CC BY 4.0) and
+  data/tram_times_20261209.csv (Public Transport Victoria, CC BY 4.0), which keep their own licences.
+  Please credit: "Bourke Street Mall street scene: Plotlay (getplotlay.com), from OpenStreetMap contributors, City of
+  Melbourne pedestrian counts and PTV timetables".
+
+VISUALS (visuals/)
+  The figures are drawn by the notebook from data/ (Produced Works), licensed under Creative Commons Attribution 4.0
+  International. Keep this credit with them: "Plotlay (getplotlay.com). Street: (c) OpenStreetMap contributors, ODbL.
+  Pedestrian counts: City of Melbourne, CC BY 4.0. Timetables: PTV, CC BY 4.0. An illustration, not a forecast."
+
+UPSTREAM SOURCES AND CHANGES
+  OpenStreetMap. (c) OpenStreetMap contributors, Open Database Licence 1.0. https://www.openstreetmap.org/copyright
+    Building lines, kerbs and street furniture, traced into walking areas, obstacles, roads and crossings.
+  City of Melbourne, Pedestrian Counting System: monthly counts per hour. Creative Commons Attribution 4.0.
+    https://data.melbourne.vic.gov.au/explore/dataset/pedestrian-counting-system-monthly-counts-per-hour/
+    The 1 pm hour on Tuesdays to Thursdays, October and November 2026, for four sensors, and their averages.
+  Public Transport Victoria, GTFS schedule. Creative Commons Attribution 4.0.
+    https://opendata.transport.vic.gov.au/dataset/gtfs-schedule
+    Tram times on Wednesday 9 December 2026 at the stops the scene uses.
+  Levels of service: J. J. Fruin, Pedestrian Planning and Design (1971).
+
+Independent work using open data, not endorsed by the City of Melbourne, PTV or the OpenStreetMap Foundation.

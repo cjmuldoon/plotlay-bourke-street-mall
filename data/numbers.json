@@ -1,0 +1,65 @@
+{
+ "start": "13:00",
+ "end": "13:10",
+ "warm_from": "12:57",
+ "seed": 7,
+ "people_per_hour_in": 15045,
+ "mean_in_street": 718,
+ "most_in_street": 879,
+ "walk_median_s": 136.7,
+ "walk_median_s_b": 162.2,
+ "lost_median_s": 26.8,
+ "lost_median_s_b": 62.4,
+ "trips": 1610,
+ "trips_b": 960,
+ "north_footpath": [
+  0.13,
+  0.46
+ ],
+ "north_footpath_los": [
+  "A",
+  "C"
+ ],
+ "north_half": [
+  0.06,
+  0.44
+ ],
+ "corner": [
+  0.38,
+  1.02
+ ],
+ "corner_los": [
+  "B",
+  "D"
+ ],
+ "counters": [
+  {
+   "name": "Bourke Street Mall (North) sensor",
+   "simulated": 2598,
+   "counted": 2609,
+   "pct": 0
+  },
+  {
+   "name": "Bourke Street Mall (South) sensor",
+   "simulated": 2154,
+   "counted": 1916,
+   "pct": 12
+  },
+  {
+   "name": "197 Elizabeth Street sensor",
+   "simulated": 1866,
+   "counted": 1842,
+   "pct": 1
+  },
+  {
+   "name": "Little Collins St-Swanston St (East) sensor",
+   "simulated": 1722,
+   "counted": 1740,
+   "pct": -1
+  }
+ ],
+ "trams_per_hour_mall": 24,
+ "cars_per_hour_bourke_b": 324,
+ "parts": 115,
+ "furniture": 46
+}

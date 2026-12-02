@@ -1,0 +1,9 @@
+option,counter,simulated_per_hour,one_way,other_way,counted_per_hour,difference_pct
+The mall today,Bourke Street Mall (North) sensor,2598,654,1944,2609,0
+The mall today,Bourke Street Mall (South) sensor,2154,810,1344,1916,12
+The mall today,197 Elizabeth Street sensor,1866,1086,780,1842,1
+The mall today,Little Collins St-Swanston St (East) sensor,1722,690,1032,1740,-1
+Cars back (illustration),Bourke Street Mall (North) sensor,2346,450,1896,2609,-10
+Cars back (illustration),Bourke Street Mall (South) sensor,1782,576,1206,1916,-7
+Cars back (illustration),197 Elizabeth Street sensor,1434,786,648,1842,-22
+Cars back (illustration),Little Collins St-Swanston St (East) sensor,1620,792,828,1740,-7

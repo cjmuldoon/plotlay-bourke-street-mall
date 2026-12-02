@@ -1,0 +1,16 @@
+option,crossing,control,waiting_person_s,longest_queue
+The mall today,"Crossing Elizabeth Street, north side",signal,4328,40
+The mall today,"Crossing Elizabeth Street, south side",signal,3067,13
+The mall today,"Crossing Swanston Street, north side",signal,10675,65
+The mall today,"Crossing Swanston Street, south side",signal,3301,17
+The mall today,Crossing Bourke Street west,signal,2171,11
+The mall today,Crossing Bourke Street east,signal,2527,14
+Cars back (illustration),"Crossing Elizabeth Street, north side",signal,3375,29
+Cars back (illustration),"Crossing Elizabeth Street, south side",signal,3277,17
+Cars back (illustration),"Crossing Swanston Street, north side",signal,32632,144
+Cars back (illustration),"Crossing Swanston Street, south side",signal,2558,15
+Cars back (illustration),Crossing Bourke Street west,signal,2465,22
+Cars back (illustration),Crossing Bourke Street east,signal,2437,10
+Cars back (illustration),Crossing to stop 5,signal,5162,20
+Cars back (illustration),Crossing Bourke Street at Elizabeth Street,signal,7401,55
+Cars back (illustration),Crossing Bourke Street at Swanston Street,signal,4253,27

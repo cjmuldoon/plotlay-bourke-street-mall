@@ -1,0 +1,101 @@
+sensor,name,date,count_1pm_hour,direction_1,direction_2
+Bou292_T,Bourke Street Mall (North),2026-10-01,2302,1126,1176
+Bou292_T,Bourke Street Mall (North),2026-10-06,2001,1008,993
+Bou292_T,Bourke Street Mall (North),2026-10-07,2231,1133,1098
+Bou292_T,Bourke Street Mall (North),2026-10-08,2720,1444,1276
+Bou292_T,Bourke Street Mall (North),2026-10-13,2259,1173,1086
+Bou292_T,Bourke Street Mall (North),2026-10-14,2225,1160,1065
+Bou292_T,Bourke Street Mall (North),2026-10-15,2321,1192,1129
+Bou292_T,Bourke Street Mall (North),2026-10-20,2407,1293,1114
+Bou292_T,Bourke Street Mall (North),2026-10-21,2303,1136,1167
+Bou292_T,Bourke Street Mall (North),2026-10-22,2427,1251,1176
+Bou292_T,Bourke Street Mall (North),2026-10-27,2325,1219,1106
+Bou292_T,Bourke Street Mall (North),2026-10-28,2184,1088,1096
+Bou292_T,Bourke Street Mall (North),2026-10-29,2452,1136,1316
+Bou292_T,Bourke Street Mall (North),2026-11-03,2006,960,1046
+Bou292_T,Bourke Street Mall (North),2026-11-04,2328,1233,1095
+Bou292_T,Bourke Street Mall (North),2026-11-05,2408,1272,1136
+Bou292_T,Bourke Street Mall (North),2026-11-10,3082,1644,1438
+Bou292_T,Bourke Street Mall (North),2026-11-11,2928,1544,1384
+Bou292_T,Bourke Street Mall (North),2026-11-12,2891,1513,1378
+Bou292_T,Bourke Street Mall (North),2026-11-17,2828,1480,1348
+Bou292_T,Bourke Street Mall (North),2026-11-18,3165,1646,1519
+Bou292_T,Bourke Street Mall (North),2026-11-19,3639,1832,1807
+Bou292_T,Bourke Street Mall (North),2026-11-24,3196,1654,1542
+Bou292_T,Bourke Street Mall (North),2026-11-25,3280,1694,1586
+Bou292_T,Bourke Street Mall (North),2026-11-26,3324,1629,1695
+Bou283_T,Bourke Street Mall (South),2026-10-01,2047,933,1114
+Bou283_T,Bourke Street Mall (South),2026-10-06,1813,959,854
+Bou283_T,Bourke Street Mall (South),2026-10-07,2173,1028,1145
+Bou283_T,Bourke Street Mall (South),2026-10-08,2162,964,1198
+Bou283_T,Bourke Street Mall (South),2026-10-13,1625,749,876
+Bou283_T,Bourke Street Mall (South),2026-10-14,1629,733,896
+Bou283_T,Bourke Street Mall (South),2026-10-15,1823,858,965
+Bou283_T,Bourke Street Mall (South),2026-10-20,1908,903,1005
+Bou283_T,Bourke Street Mall (South),2026-10-21,2125,969,1156
+Bou283_T,Bourke Street Mall (South),2026-10-22,1710,795,915
+Bou283_T,Bourke Street Mall (South),2026-10-27,1974,916,1058
+Bou283_T,Bourke Street Mall (South),2026-10-28,1785,825,960
+Bou283_T,Bourke Street Mall (South),2026-10-29,2021,944,1077
+Bou283_T,Bourke Street Mall (South),2026-11-03,1488,765,723
+Bou283_T,Bourke Street Mall (South),2026-11-04,1744,801,943
+Bou283_T,Bourke Street Mall (South),2026-11-05,1901,878,1023
+Bou283_T,Bourke Street Mall (South),2026-11-10,1380,476,904
+Bou283_T,Bourke Street Mall (South),2026-11-11,1447,498,949
+Bou283_T,Bourke Street Mall (South),2026-11-12,2218,1034,1184
+Bou283_T,Bourke Street Mall (South),2026-11-17,1982,946,1036
+Bou283_T,Bourke Street Mall (South),2026-11-18,2019,952,1067
+Bou283_T,Bourke Street Mall (South),2026-11-19,2080,992,1088
+Bou283_T,Bourke Street Mall (South),2026-11-24,2110,1060,1050
+Bou283_T,Bourke Street Mall (South),2026-11-25,2269,1074,1195
+Bou283_T,Bourke Street Mall (South),2026-11-26,2465,1246,1219
+Eli197_T,197 Elizabeth Street,2026-10-01,1780,831,949
+Eli197_T,197 Elizabeth Street,2026-10-06,1625,782,843
+Eli197_T,197 Elizabeth Street,2026-10-07,1882,914,968
+Eli197_T,197 Elizabeth Street,2026-10-08,2066,931,1135
+Eli197_T,197 Elizabeth Street,2026-10-13,1982,963,1019
+Eli197_T,197 Elizabeth Street,2026-10-14,1777,841,936
+Eli197_T,197 Elizabeth Street,2026-10-15,2047,970,1077
+Eli197_T,197 Elizabeth Street,2026-10-20,1839,818,1021
+Eli197_T,197 Elizabeth Street,2026-10-21,1730,826,904
+Eli197_T,197 Elizabeth Street,2026-10-22,1832,852,980
+Eli197_T,197 Elizabeth Street,2026-10-27,1895,900,995
+Eli197_T,197 Elizabeth Street,2026-10-28,1666,802,864
+Eli197_T,197 Elizabeth Street,2026-10-29,1870,838,1032
+Eli197_T,197 Elizabeth Street,2026-11-03,1307,676,631
+Eli197_T,197 Elizabeth Street,2026-11-04,1748,867,881
+Eli197_T,197 Elizabeth Street,2026-11-05,1887,870,1017
+Eli197_T,197 Elizabeth Street,2026-11-10,1834,834,1000
+Eli197_T,197 Elizabeth Street,2026-11-11,1752,836,916
+Eli197_T,197 Elizabeth Street,2026-11-12,1872,857,1015
+Eli197_T,197 Elizabeth Street,2026-11-17,1881,866,1015
+Eli197_T,197 Elizabeth Street,2026-11-18,1977,925,1052
+Eli197_T,197 Elizabeth Street,2026-11-19,2016,971,1045
+Eli197_T,197 Elizabeth Street,2026-11-24,1784,774,1010
+Eli197_T,197 Elizabeth Street,2026-11-25,1919,845,1074
+Eli197_T,197 Elizabeth Street,2026-11-26,2077,970,1107
+Swa148_T,Little Collins St-Swanston St (East),2026-10-01,1616,574,1042
+Swa148_T,Little Collins St-Swanston St (East),2026-10-06,1352,495,857
+Swa148_T,Little Collins St-Swanston St (East),2026-10-07,1779,751,1028
+Swa148_T,Little Collins St-Swanston St (East),2026-10-08,1864,745,1119
+Swa148_T,Little Collins St-Swanston St (East),2026-10-13,1532,600,932
+Swa148_T,Little Collins St-Swanston St (East),2026-10-14,1725,697,1028
+Swa148_T,Little Collins St-Swanston St (East),2026-10-15,1739,712,1027
+Swa148_T,Little Collins St-Swanston St (East),2026-10-20,1563,617,946
+Swa148_T,Little Collins St-Swanston St (East),2026-10-21,1618,649,969
+Swa148_T,Little Collins St-Swanston St (East),2026-10-22,1441,534,907
+Swa148_T,Little Collins St-Swanston St (East),2026-10-27,1623,636,987
+Swa148_T,Little Collins St-Swanston St (East),2026-10-28,1784,743,1041
+Swa148_T,Little Collins St-Swanston St (East),2026-10-29,1806,771,1035
+Swa148_T,Little Collins St-Swanston St (East),2026-11-03,1346,523,823
+Swa148_T,Little Collins St-Swanston St (East),2026-11-04,1596,621,975
+Swa148_T,Little Collins St-Swanston St (East),2026-11-05,1636,689,947
+Swa148_T,Little Collins St-Swanston St (East),2026-11-10,1670,638,1032
+Swa148_T,Little Collins St-Swanston St (East),2026-11-11,1778,758,1020
+Swa148_T,Little Collins St-Swanston St (East),2026-11-12,1974,864,1110
+Swa148_T,Little Collins St-Swanston St (East),2026-11-17,1717,721,996
+Swa148_T,Little Collins St-Swanston St (East),2026-11-18,1997,820,1177
+Swa148_T,Little Collins St-Swanston St (East),2026-11-19,1982,796,1186
+Swa148_T,Little Collins St-Swanston St (East),2026-11-24,2055,959,1096
+Swa148_T,Little Collins St-Swanston St (East),2026-11-25,2122,962,1160
+Swa148_T,Little Collins St-Swanston St (East),2026-11-26,2175,917,1258

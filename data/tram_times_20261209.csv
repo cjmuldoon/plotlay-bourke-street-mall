@@ -1,0 +1,261 @@
+stop_id,time,route,direction,headsign
+19497,12:50:00,5,1,Malvern
+19497,12:53:00,1,1,South Melbourne Beach
+19497,12:54:00,72,1,Camberwell
+19497,12:55:00,3,1,East Malvern
+19497,12:56:00,6,1,Glen Iris
+19497,12:57:00,16,1,Kew
+19497,12:57:00,64,1,East Brighton
+19497,13:01:00,67,1,Carnegie
+19497,13:02:00,5,1,Malvern
+19497,13:03:00,1,1,South Melbourne Beach
+19497,13:06:00,72,1,Camberwell
+19497,13:07:00,3,1,East Malvern
+19497,13:08:00,6,1,Glen Iris
+19497,13:09:00,16,1,Kew
+19497,13:09:00,64,1,East Brighton
+19497,13:13:00,1,1,South Melbourne Beach
+19497,13:13:00,5,1,Malvern
+19497,13:14:00,67,1,Carnegie
+19497,13:17:00,72,1,Camberwell
+19497,13:19:00,6,1,Glen Iris
+19497,13:20:00,3,1,East Malvern
+19497,13:21:00,64,1,East Brighton
+19497,13:22:00,16,1,Kew
+19497,13:25:00,1,1,South Melbourne Beach
+19497,13:25:00,5,1,Malvern
+19497,13:26:00,67,1,Carnegie
+19497,13:28:00,72,1,Camberwell
+19497,13:31:00,6,1,Glen Iris
+19497,13:32:00,3,1,East Malvern
+19497,13:33:00,16,1,Kew
+19497,13:34:00,64,1,East Brighton
+19497,13:35:00,1,1,South Melbourne Beach
+19497,13:38:00,5,1,Malvern
+19497,13:39:00,67,1,Carnegie
+19497,13:40:00,6,1,Glen Iris
+19497,13:41:00,72,1,Camberwell
+19497,13:44:00,3,1,East Malvern
+19497,13:45:00,16,1,Kew
+19497,13:46:00,1,1,South Melbourne Beach
+19497,13:47:00,64,1,East Brighton
+19497,13:50:00,6,1,Glen Iris
+19497,13:51:00,67,1,Carnegie
+19497,13:52:00,5,1,Malvern
+19497,13:53:00,72,1,Camberwell
+19497,13:55:00,1,1,South Melbourne Beach
+19497,13:56:00,3,1,East Malvern
+19497,13:57:00,16,1,Kew
+19497,13:58:00,64,1,East Brighton
+19497,14:00:00,6,1,Glen Iris
+19497,14:02:00,67,1,Carnegie
+19497,14:04:00,5,1,Malvern
+19497,14:04:00,72,1,Camberwell
+19497,14:05:00,1,1,South Melbourne Beach
+19497,14:08:00,16,1,Kew
+19497,14:09:00,3,1,East Malvern
+19497,14:09:00,6,1,Glen Iris
+19497,14:10:00,64,1,East Brighton
+19687,12:50:00,72,0,Melbourne University
+19687,12:51:00,6,0,Moreland
+19687,12:55:00,3,0,Melbourne University
+19687,12:56:00,16,0,Melbourne University
+19687,12:56:00,64,0,Melbourne University
+19687,12:57:00,1,0,East Coburg
+19687,13:00:00,5,0,Melbourne University
+19687,13:01:00,67,0,Melbourne University
+19687,13:02:00,72,0,Melbourne University
+19687,13:03:00,6,0,Moreland
+19687,13:07:00,16,0,Melbourne University
+19687,13:07:00,3,0,Melbourne University
+19687,13:08:00,64,0,Melbourne University
+19687,13:09:00,1,0,East Coburg
+19687,13:12:00,67,0,Melbourne University
+19687,13:13:00,5,0,Melbourne University
+19687,13:14:00,6,0,Moreland
+19687,13:15:00,72,0,Melbourne University
+19687,13:18:00,16,0,Melbourne University
+19687,13:19:00,1,0,East Coburg
+19687,13:19:00,3,0,Melbourne University
+19687,13:21:00,64,0,Melbourne University
+19687,13:24:00,6,0,Moreland
+19687,13:25:00,67,0,Melbourne University
+19687,13:26:00,5,0,Melbourne University
+19687,13:27:00,72,0,Melbourne University
+19687,13:28:00,1,0,East Coburg
+19687,13:30:00,16,0,Melbourne University
+19687,13:31:00,3,0,Melbourne University
+19687,13:32:00,64,0,Melbourne University
+19687,13:33:00,6,0,Moreland
+19687,13:36:00,67,0,Melbourne University
+19687,13:37:00,72,0,Melbourne University
+19687,13:38:00,1,0,East Coburg
+19687,13:39:00,5,0,Melbourne University
+19687,13:42:00,16,0,Melbourne University
+19687,13:43:00,6,0,Moreland
+19687,13:44:00,3,0,Melbourne University
+19687,13:45:00,64,0,Melbourne University
+19687,13:48:00,1,0,East Coburg
+19687,13:49:00,67,0,Melbourne University
+19687,13:50:00,72,0,Melbourne University
+19687,13:51:00,5,0,Melbourne University
+19687,13:53:00,6,0,Moreland
+19687,13:54:00,16,0,Melbourne University
+19687,13:56:00,3,0,Melbourne University
+19687,13:57:00,64,0,Melbourne University
+19687,13:58:00,1,0,East Coburg
+19687,14:01:00,67,0,Melbourne University
+19687,14:02:00,72,0,Melbourne University
+19687,14:03:00,6,0,Moreland
+19687,14:04:00,5,0,Melbourne University
+19687,14:06:00,16,0,Melbourne University
+19687,14:07:00,1,0,East Coburg
+19687,14:08:00,3,0,Melbourne University
+19687,14:09:00,64,0,Melbourne University
+17852,12:51:00,57,0,West Maribyrnong
+17852,12:53:00,19,0,North Coburg
+17852,12:55:00,59,0,Airport West
+17852,12:58:00,57,0,West Maribyrnong
+17852,12:59:00,19,0,North Coburg
+17852,13:03:00,59,0,Airport West
+17852,13:05:00,19,0,North Coburg
+17852,13:07:00,57,0,West Maribyrnong
+17852,13:11:00,59,0,Airport West
+17852,13:12:00,19,0,North Coburg
+17852,13:14:00,57,0,West Maribyrnong
+17852,13:17:00,59,0,Airport West
+17852,13:18:00,19,0,North Coburg
+17852,13:22:00,57,0,West Maribyrnong
+17852,13:24:00,19,0,North Coburg
+17852,13:26:00,59,0,Airport West
+17852,13:29:00,57,0,West Maribyrnong
+17852,13:30:00,19,0,North Coburg
+17852,13:34:00,59,0,Airport West
+17852,13:36:00,19,0,North Coburg
+17852,13:38:00,57,0,West Maribyrnong
+17852,13:41:00,59,0,Airport West
+17852,13:42:00,19,0,North Coburg
+17852,13:46:00,57,0,West Maribyrnong
+17852,13:48:00,19,0,North Coburg
+17852,13:50:00,59,0,Airport West
+17852,13:54:00,57,0,West Maribyrnong
+17852,13:55:00,19,0,North Coburg
+17852,13:58:00,59,0,Airport West
+17852,14:01:00,19,0,North Coburg
+17852,14:02:00,57,0,West Maribyrnong
+17852,14:05:00,59,0,Airport West
+17852,14:06:00,19,0,North Coburg
+17852,14:10:00,57,0,West Maribyrnong
+17875,12:52:00,59,1,Flinders Street Station
+17875,12:55:00,19,1,Flinders Street Station
+17875,12:56:00,57,1,Flinders Street Station
+17875,13:00:00,59,1,Flinders Street Station
+17875,13:02:00,19,1,Flinders Street Station
+17875,13:04:00,57,1,Flinders Street Station
+17875,13:07:00,59,1,Flinders Street Station
+17875,13:08:00,19,1,Flinders Street Station
+17875,13:12:00,57,1,Flinders Street Station
+17875,13:14:00,19,1,Flinders Street Station
+17875,13:16:00,59,1,Flinders Street Station
+17875,13:19:00,57,1,Flinders Street Station
+17875,13:20:00,19,1,Flinders Street Station
+17875,13:24:00,59,1,Flinders Street Station
+17875,13:26:00,19,1,Flinders Street Station
+17875,13:28:00,57,1,Flinders Street Station
+17875,13:31:00,59,1,Flinders Street Station
+17875,13:32:00,19,1,Flinders Street Station
+17875,13:35:00,57,1,Flinders Street Station
+17875,13:38:00,19,1,Flinders Street Station
+17875,13:39:00,59,1,Flinders Street Station
+17875,13:43:00,57,1,Flinders Street Station
+17875,13:45:00,19,1,Flinders Street Station
+17875,13:47:00,59,1,Flinders Street Station
+17875,13:51:00,19,1,Flinders Street Station
+17875,13:52:00,57,1,Flinders Street Station
+17875,13:55:00,59,1,Flinders Street Station
+17875,13:56:00,19,1,Flinders Street Station
+17875,13:59:00,57,1,Flinders Street Station
+17875,14:01:00,19,1,Flinders Street Station
+17875,14:03:00,59,1,Flinders Street Station
+17875,14:06:00,19,1,Flinders Street Station
+17875,14:07:00,57,1,Flinders Street Station
+17594,12:51:00,86,1,Waterfront City Docklands
+17594,12:56:00,96,1,St Kilda Beach
+17594,12:59:00,86,1,Waterfront City Docklands
+17594,13:04:00,96,1,St Kilda Beach
+17594,13:07:00,86,1,Waterfront City Docklands
+17594,13:12:00,96,1,St Kilda Beach
+17594,13:15:00,86,1,Waterfront City Docklands
+17594,13:20:00,96,1,St Kilda Beach
+17594,13:23:00,86,1,Waterfront City Docklands
+17594,13:28:00,96,1,St Kilda Beach
+17594,13:31:00,86,1,Waterfront City Docklands
+17594,13:36:00,96,1,St Kilda Beach
+17594,13:39:00,86,1,Waterfront City Docklands
+17594,13:44:00,96,1,St Kilda Beach
+17594,13:47:00,86,1,Waterfront City Docklands
+17594,13:52:00,96,1,St Kilda Beach
+17594,13:55:00,86,1,Waterfront City Docklands
+17594,14:00:00,96,1,St Kilda Beach
+17594,14:03:00,86,1,Waterfront City Docklands
+17594,14:08:00,96,1,St Kilda Beach
+17593,12:54:00,96,1,St Kilda Beach
+17593,12:57:00,86,1,Waterfront City Docklands
+17593,13:02:00,96,1,St Kilda Beach
+17593,13:05:00,86,1,Waterfront City Docklands
+17593,13:10:00,96,1,St Kilda Beach
+17593,13:13:00,86,1,Waterfront City Docklands
+17593,13:18:00,96,1,St Kilda Beach
+17593,13:21:00,86,1,Waterfront City Docklands
+17593,13:26:00,96,1,St Kilda Beach
+17593,13:29:00,86,1,Waterfront City Docklands
+17593,13:34:00,96,1,St Kilda Beach
+17593,13:37:00,86,1,Waterfront City Docklands
+17593,13:42:00,96,1,St Kilda Beach
+17593,13:45:00,86,1,Waterfront City Docklands
+17593,13:50:00,96,1,St Kilda Beach
+17593,13:53:00,86,1,Waterfront City Docklands
+17593,13:58:00,96,1,St Kilda Beach
+17593,14:01:00,86,1,Waterfront City Docklands
+17593,14:06:00,96,1,St Kilda Beach
+17593,14:09:00,86,1,Waterfront City Docklands
+17887,12:53:00,86,0,Bundoora RMIT
+17887,12:56:00,96,0,East Brunswick
+17887,13:01:00,86,0,Bundoora RMIT
+17887,13:04:00,96,0,East Brunswick
+17887,13:09:00,86,0,Bundoora RMIT
+17887,13:12:00,96,0,East Brunswick
+17887,13:17:00,86,0,Bundoora RMIT
+17887,13:20:00,96,0,East Brunswick
+17887,13:25:00,86,0,Bundoora RMIT
+17887,13:28:00,96,0,East Brunswick
+17887,13:33:00,86,0,Bundoora RMIT
+17887,13:36:00,96,0,East Brunswick
+17887,13:41:00,86,0,Bundoora RMIT
+17887,13:44:00,96,0,East Brunswick
+17887,13:49:00,86,0,Bundoora RMIT
+17887,13:52:00,96,0,East Brunswick
+17887,13:57:00,86,0,Bundoora RMIT
+17887,14:01:00,96,0,East Brunswick
+17887,14:05:00,86,0,Bundoora RMIT
+17887,14:09:00,96,0,East Brunswick
+17888,12:54:00,86,0,Bundoora RMIT
+17888,12:57:00,96,0,East Brunswick
+17888,13:02:00,86,0,Bundoora RMIT
+17888,13:05:00,96,0,East Brunswick
+17888,13:10:00,86,0,Bundoora RMIT
+17888,13:13:00,96,0,East Brunswick
+17888,13:18:00,86,0,Bundoora RMIT
+17888,13:21:00,96,0,East Brunswick
+17888,13:26:00,86,0,Bundoora RMIT
+17888,13:29:00,96,0,East Brunswick
+17888,13:34:00,86,0,Bundoora RMIT
+17888,13:37:00,96,0,East Brunswick
+17888,13:42:00,86,0,Bundoora RMIT
+17888,13:45:00,96,0,East Brunswick
+17888,13:50:00,86,0,Bundoora RMIT
+17888,13:53:00,96,0,East Brunswick
+17888,13:58:00,86,0,Bundoora RMIT
+17888,14:02:00,96,0,East Brunswick
+17888,14:06:00,86,0,Bundoora RMIT
+17888,14:10:00,96,0,East Brunswick
