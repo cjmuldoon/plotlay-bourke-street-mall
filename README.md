@@ -56,6 +56,8 @@ October and November 2026 (25 days):
 
 GeoJSON is in longitude and latitude (WGS 84).
 
+The CSV files open in Power BI Desktop with Get data, Text/CSV, or in pandas.
+
 ## Run the notebook
 
 ```bash
